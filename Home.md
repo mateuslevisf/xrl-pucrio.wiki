@@ -4,10 +4,6 @@ This Wiki serves as both a general guide for the project and as the final report
 
 ## Goals
 
-
-# Structure
-
 ## Funcional requirements
-
 
 ## Non-functional requirements
