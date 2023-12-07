@@ -1,5 +1,5 @@
 ## Goals
 
-## Funcional requirements
+## Functional requirements
 
 ## Non-functional requirements
