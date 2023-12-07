@@ -13,5 +13,5 @@ Suppose there is a Computer Science student who is just starting out their studi
 In this repo, basic classes for RL such as the classes for agents (Agent) and environments (EnvironmentInstance) were made to be as generic as possible and were expanded through subclasses (such as QAgent/DQNAgent andBlackjackEnvironment/CartpoleEnvironment). So the student can not only look at the implementation but also install and run the projec through the commands available in the README file plus the [technique]_args.JSON files with little prior knowledge of the RL subjects. This is possible since XRL techniques are just RL techniques augmented to be "explainable", which will also help the students in understanding what the model is doing in each program execution.
 
 
-## Unsuccessful
+## Problematic
 
