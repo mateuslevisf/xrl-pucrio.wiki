@@ -2,16 +2,35 @@
 
 1. Researcher who wants to investigate technique implementations
 
-Suppose there is a user with basic knowledge of the Reinforcement Learning area who is looking into the area of Explainable Reinforcement Learning (XRL). They have read both of the source papers for this project and are now looking into implementations. 
+**Actor**: Researcher with basic knowledge of Reinforcement Learning subject and code
 
-By accessing the repository of this project, they can look at the source code - more specifically the "QAgent.py" and the "viper.py" files - in order to explore possible implementations of the techniques that are different from the original source codes. They will find the code is more modular and generic than the original paper source codebases, since they suffer of the problem commonly found in RL projects of being extremely specific to a given environment or agent implementation. They will not need to install the project to look at the code, though they can download it in order to investigate code through their preferred code editor.
+**Precondition**: Must have read the source papers of the techniques implemented in the project
+
+**Steps**:
+* Gets local copy of project code either by downloading ZIP or cloning the repository
+* Opens code through preferred code editor
+* Opens project files `QAgent.py` and `viper.py` in order to look at implementations of Belief Map/H-Values and VIPER techniques respectively
+
+**Termination**: Researcher ends use of project after investigation or installs in order to initiate testing use case
 
 2. Student who wishes to test out RL models/techniques
 
-Suppose there is a Computer Science student who is just starting out their studies of Reinforcement Learning. A problem with RL tutorials and lessons is that they are commonly designed with the idea of applying a single technique in a single environment (i.e. SARSA in Atari Pong). This makes generalizing the code not much of a priority. 
+**Actor**: Student with basic knowledge of software/programming but novice to Reinforcement Learning/XRL
 
-In this repo, basic classes for RL such as the classes for agents (Agent) and environments (EnvironmentInstance) were made to be as generic as possible and were expanded through subclasses (such as QAgent/DQNAgent andBlackjackEnvironment/CartpoleEnvironment). So the student can not only look at the implementation but also install and run the projec through the commands available in the README file plus the [technique]_args.JSON files with little prior knowledge of the RL subjects. This is possible since XRL techniques are just RL techniques augmented to be "explainable", which will also help the students in understanding what the model is doing in each program execution.
+**Precondition**: Must have basic knowledge of Git and Python software running
 
+**Steps**:
+* Gets local copy of project code either by downloading ZIP or cloning the repository
+* Installs program through commands available in README.md and/or Instruction wiki page
+* Runs project with basic configurations with following command:
+
+```
+python xrlpucrio.py
+```
+
+* Waits until project finishes running H-Values technique on Blackjack environment, following execution through printed logs in terminal window
+
+**Termination**: Execution results are saved in ``results`` folder and are opened by user for investigation
 
 ## Problematic
 
