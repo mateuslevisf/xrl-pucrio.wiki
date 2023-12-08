@@ -1,3 +1,5 @@
+## Project execution
+
 The flow of the project can be described as such:
 
 1. After the user executes the program (either through an input file or the CLI), input arguments are parsed to generate the program configuration to be ran.
