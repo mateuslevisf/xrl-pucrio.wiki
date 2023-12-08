@@ -14,6 +14,7 @@ This repository was created for the INF2102 discipline in the PUC-Rio Informatic
 * Two available Gymnasium environments:
     * [Blackjack](https://gymnasium.farama.org/environments/toy_text/blackjack/)
     * [Cart Pole](https://gymnasium.farama.org/environments/classic_control/cart_pole/)
+* Q-Learning and Deep Q-Learning Network agents can be trained and evaluated
 * Model and technique configuration via CLI arguments or JSON file input
 * Generic Agent and Environment classes to ease future expansions
 
