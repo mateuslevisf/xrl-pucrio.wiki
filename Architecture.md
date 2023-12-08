@@ -8,3 +8,13 @@ The flow of the project can be described as such:
 6. After the end of training, the model is saved.
 7. If the technique being ran is VIPER, the program starts training the Decision Tree Agent using an imitation learning loop. An image is generated for the resulting decision tree.
 8. The program saves ending evaluation plots along with other results and ends execution.
+
+## Results
+
+Every program execution generates an "evaluation results" plot:
+![Blackjack-v1_evaluation_results](https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/d9f44a73-d58b-4e3c-89c9-8309a4039228)
+
+Running the H-Values technique generates Q-Values and H-Values plots:
+
+![blackjack_h_values](https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/b8715f23-8f52-4994-b6d4-116342e85327)
+![blackjack_q_values](https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/3371c7b4-5270-4599-85a9-3498fbf62b3d)
