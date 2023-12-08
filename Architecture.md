@@ -6,4 +6,4 @@ The `q_agent.py` and `dqn_agent.py` hold, respectively, an agent that uses Q-Lea
 
 The `decision_tree.py` agent uses a Decision Tree for action selection. It was designed for use in the VIPER technique, though one can try using it as its own agent by adapting it a little (though this is not implemented by default in the project).
 
-## `[environments](https://github.com/mateuslevisf/xrl-pucrio/tree/main/environments)`
+## [environments](https://github.com/mateuslevisf/xrl-pucrio/tree/main/environments)
