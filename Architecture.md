@@ -19,3 +19,5 @@ Running the H-Values technique generates Q-Values and H-Values table plots:
 
 <img src="https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/b8715f23-8f52-4994-b6d4-116342e85327" alt="blackjack_q_values" width="600"/>
 <img src="https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/3371c7b4-5270-4599-85a9-3498fbf62b3d" alt="blackjack_h_values" width="600"/>
+
+DQN-based agents are saved as .pyt (PyTorch) files.
