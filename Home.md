@@ -4,6 +4,8 @@ This Wiki serves as both a general guide for the project and as the final report
 
 This repository was created for the INF2102 discipline in the PUC-Rio Informatics M.Sci program. The goal of this project is to serve as both a basic introduction to the explainable reinforcement learning (XRL) world and a sandbox for other XRL students/researchers to try out running XRL techniques with as little pre-running work as possible. This was done through the implementation of two different XRL techniques (Belief Maps and VIPER) in a single codebase with non-technique-specific functions and classes being as generic as possible.
 
+These two specific techniques are chosen because of their relative simplicity and their common use of Q-Learning/DQN policies. Alongside that, the Belief Map/H-Values technique is a case of the "interpretable box" paradigm, in the sense that it is applied alongside model training. Meanwhile, the VIPER technique is a case of the "model distillation" paradigm, where a RL agent is trained and then a XRL technique is applied _a posteriori_ in order to explain the result obtained through the usual RL training loop.
+
 ## Features
 
 * Implementation of two XRL techniques:
