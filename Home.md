@@ -14,3 +14,10 @@ This repository was created for the INF2102 discipline in the PUC-Rio Informatic
     * [Cart Pole](https://gymnasium.farama.org/environments/classic_control/cart_pole/)
 * Model and technique configuration via CLI arguments or JSON file input
 * Generic Agent and Environment classes to ease future expansions
+
+## Wiki Index
+
+* [Architecture](https://github.com/mateuslevisf/xrl-pucrio/wiki/Architecture) - how the project works, i.e. how classes are related and general flow of execution.
+* [Pre-development](https://github.com/mateuslevisf/xrl-pucrio/wiki/Pre%E2%80%90development) - project goals and requirements.
+* [Structure](https://github.com/mateuslevisf/xrl-pucrio/wiki/Structure) - Description of folders and files.
+* [Use Cases](https://github.com/mateuslevisf/xrl-pucrio/wiki/Use-Cases) - Example use cases.
