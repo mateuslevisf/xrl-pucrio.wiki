@@ -9,3 +9,7 @@ The `q_agent.py` and `dqn_agent.py` hold, respectively, an agent that uses Q-Lea
 The `decision_tree.py` agent uses a Decision Tree for action selection. It was designed for use in the VIPER technique, though one can try using it as its own agent by adapting it a little (though this is not implemented by default in the project).
 
 ## [environments](https://github.com/mateuslevisf/xrl-pucrio/tree/main/environments)
+
+An `Environment`, as defined in the `env_instance.py` file, is a class that holds base functions for an environment (more specifically a [Gymnasium](https://gymnasium.farama.org/) one) in a Reinforcement Learning context. The most important class function is the `loop`, which holds the code for a basic Reinforcement Learning training loop (with evaluation rounds every `evaluation_interval` episodes). Another important function is `evaluate`, which holds a loop similar to the `loop` function but without training, serving to quickly generate a summary of the performance of an agent. The `generate_plots` function generates a simple line plot showcasing the performance of the agent in the evaluation periods of training.
+
+The `blackjack.py` and `cartpole.py` files hold classes that inherit from the base `Environment` class described above but expand the functions to allow usage of the Blackjack and Cart Pole Gymnasium environments. In particular, the `Cartpole` class wraps the base `Environment` class in order to discretize the observation space and allow the use of the DQN and Q-Learning RL methods.
