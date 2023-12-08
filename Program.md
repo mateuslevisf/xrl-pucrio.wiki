@@ -4,7 +4,7 @@ The flow of the project can be described as such:
 
 1. After the user executes the program (either through an input file or the CLI), input arguments are parsed to generate the program configuration to be ran.
 2. If any parameters are missing, these are completed during the parsing.
-3. Once arguments are parsed, the chosen environment and agent are instantiated in this order - since agents might need the observation and action space shapes to be properly configured.
+3. Once arguments are parsed, the chosen environment and agent are instantiated in this order - since agents might need the observation and action space shapes to be properly configured. The final program configuration (determined after parsing) is printed in the terminal window which is running the program.
 4. The basic RL training loop is executed. The loop is interrupted after a fixed number of steps until the program completes all episodes for evaluation periods, in which training is stopped and evaluation results are saved in order to gauge model/agent performance.
 5. If the technique being ran is H-Values/Belief Map, it is executed during agent training.
 6. After the end of training, the model is saved.
