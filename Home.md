@@ -29,3 +29,11 @@ This is a nice contrast that exemplifies the difference between the two paradigm
 * [Pre-development](https://github.com/mateuslevisf/xrl-pucrio/wiki/Pre%E2%80%90development) - project goals and requirements.
 * [Structure](https://github.com/mateuslevisf/xrl-pucrio/wiki/Structure) - Description of folders and files.
 * [Use Cases](https://github.com/mateuslevisf/xrl-pucrio/wiki/Use-Cases) - Example use cases.
+
+## References
+
+This codebase was inspired by multiple sources and other repositories.
+
+For general RL code (such as training loop), see the ["Solving Blackjack with QLearning" tutorial](https://gymnasium.farama.org/tutorials/training_agents/blackjack_tutorial/) by Gymnasium.
+
+For the Belief Map/H-values technique, see the [What Did You Think Would Happen? Explaining Agent Behaviour Through Intended Outcomes](https://arxiv.org/abs/2011.05064) paper and the [rl-intention](https://github.com/hmhyau/rl-intention/) repo for the paper source code.
