@@ -1,1 +1,1 @@
-a
+Refer to the `classes_XRLPucRio.png` and `packages_XRLPucRio.png` images to easily understand how project classes are related to each other.
