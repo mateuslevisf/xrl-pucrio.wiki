@@ -14,5 +14,8 @@
 
 ## Non-functional requirements
 
-1. There must be a generic agent class with basic policy-updating and action-selecting functionalities.
-2. There must be a generic environment class with generic step and agent evaluation functionalities.
+1. There should be a generic agent class with basic policy-updating and action-selecting functionalities.
+2. There should be a generic environment class with generic step and agent evaluation functionalities.
+3. Parameter input files should be in JSON format for visual clarity and easy editing.
+4. Program should save models after training.
+5. Program should be able to load models in order to skip training if technique being appled is post-training.
