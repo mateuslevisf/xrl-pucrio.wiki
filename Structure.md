@@ -1,6 +1,16 @@
 Each section of this page refers to a folder in the project; secion titles link to the corresponding section in the GitHub Code page.
 
-Refer to the [classes_XRLPucRio.png](https://github.com/mateuslevisf/xrl-pucrio/blob/main/classes_XRLPucRio.png) and [packages_XRLPucRio.png](https://github.com/mateuslevisf/xrl-pucrio/blob/main/packages_XRLPucRio.png) images to quickly visualize how project classes and modules are related to each other.
+## Images
+
+**Non-test classes**:
+
+![image](https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/4d332494-25f4-48e9-ae52-cb71d879b996)
+
+**Test classes**:
+
+![image](https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/e2deea68-3685-4766-b1f1-7df47c0317e9)
+
+See the [packages](https://github.com/mateuslevisf/xrl-pucrio/blob/main/packages_XRLPucRio.png) image for the package diagram.
 
 ## Outer files
 
