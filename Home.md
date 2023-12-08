@@ -7,9 +7,10 @@ This epository was created for the INF2102 discipline in the PUC-Rio Informatics
 ## Features
 
 * Implementation of two XRL techniques:
-** Belief Map/H-values, from the [What Did You Think Would Happen? Explaining Agent Behaviour Through Intended Outcomes](https://arxiv.org/abs/2011.05064) paper;
-** VIPER technique, from the [Verifiable Reinforcement Learning via Policy Extraction](https://arxiv.org/abs/1805.08328) paper.
+    * Belief Map/H-values, from the [What Did You Think Would Happen? Explaining Agent Behaviour Through Intended Outcomes](https://arxiv.org/abs/2011.05064) paper;
+    * VIPER technique, from the [Verifiable Reinforcement Learning via Policy Extraction](https://arxiv.org/abs/1805.08328) paper.
 * Two available Gymnasium environments:
-** [Blackjack](https://gymnasium.farama.org/environments/toy_text/blackjack/)
-** [Cart Pole](https://gymnasium.farama.org/environments/classic_control/cart_pole/)
+    * [Blackjack](https://gymnasium.farama.org/environments/toy_text/blackjack/)
+    * [Cart Pole](https://gymnasium.farama.org/environments/classic_control/cart_pole/)
 * Model and technique configuration via CLI arguments or JSON file input
+* Generic Agent and Environment classes to ease future expansions
