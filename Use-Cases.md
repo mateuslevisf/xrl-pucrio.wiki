@@ -15,3 +15,8 @@ In this repo, basic classes for RL such as the classes for agents (Agent) and en
 
 ## Problematic
 
+1. Student who wants to run H-Values/Belief Map XRL technique on DQN
+
+Suppose the same student as of successful use case 2 who now wants to test out the Belief Map/H-Values technique on a Deep Q-Learning network. Currently, this is not supported. The H-Values/Belief Map technique is only fully implemented for the regular (non-NN using) Q-Learning agent, so the program automatically ignores the "-deep" flag used by the student through the CLI. A log is shown to the user that since the Belief Map technique is not implemented for a DQN, the model will be trained normally on the chosen environment and will generate evaluation results, but will not generate Belief Map/H-values specific plots.
+
+2. 
