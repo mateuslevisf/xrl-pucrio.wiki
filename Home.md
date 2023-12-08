@@ -18,6 +18,7 @@ This repository was created for the INF2102 discipline in the PUC-Rio Informatic
 ## Wiki Index
 
 * [Architecture](https://github.com/mateuslevisf/xrl-pucrio/wiki/Architecture) - how the project works, i.e. how classes are related and general flow of execution.
+* [Instructions](https://github.com/mateuslevisf/xrl-pucrio/wiki/Instructions) - detailed instructions on running and using the project.
 * [Pre-development](https://github.com/mateuslevisf/xrl-pucrio/wiki/Pre%E2%80%90development) - project goals and requirements.
 * [Structure](https://github.com/mateuslevisf/xrl-pucrio/wiki/Structure) - Description of folders and files.
 * [Use Cases](https://github.com/mateuslevisf/xrl-pucrio/wiki/Use-Cases) - Example use cases.
