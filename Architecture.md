@@ -1,3 +1,5 @@
+Each section of this page refers to a folder in the project. Note that the section title links to the corresponding section in the GitHub Code page.
+
 ## [agents](https://github.com/mateuslevisf/xrl-pucrio/tree/main/agents)
 
 An `Agent`, as defined in the `agent.py` file, is a class that holds base functions for an agent in a Reinforcement Learning context. The agent can output an action to an input observation and then be updated with the resulting reward and next observed state. All agents should inherit from the base `Agent` class and since each function can have very different behaviours depending on the policy the agent uses, most functions by default raise an `NotImplementedError`.
