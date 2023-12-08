@@ -24,7 +24,10 @@ Running the H-Values technique generates Q-Values and H-Values table plots:
 <img src="https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/b8715f23-8f52-4994-b6d4-116342e85327" alt="blackjack_q_values" width="600"/>
 <img src="https://github.com/mateuslevisf/xrl-pucrio/assets/54584026/3371c7b4-5270-4599-85a9-3498fbf62b3d" alt="blackjack_h_values" width="600"/>
 
+
 The above Q-Values plot was generated for the Blackjack environment. It represents the expected discounted reward values learned by the agent after training for a given state and action pair. In the case of the Blackjack environment, the state is defined by the value of the player's hand and the value of the dealer's hand (that is, the card the dealer is showing). Each plot represents an action and if the "usable ace" is available or not. For more information about the Blackjack environment, see Gymnasium documentation linked in the "Description" section.
+
+The H-Values plot is specific to the Blackjack environment; it represents what the agent expects to happen after a given state and action. A high "h-value" for a given state represents that the agent expects to see that state in later runs or after taking an action. For more information, see the Belief/H-Values paper.
 
 Running the VIPER technique generates an image of the resulting Decision Tree as a .png file.
 
