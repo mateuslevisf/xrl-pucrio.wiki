@@ -12,12 +12,27 @@ conda activate xrlpucrio
 
 ## Execution
 
+### Running through the CLI
+
 To run with default configuration:
 ```
 python xrlpucrio.py
 ```
 
 The -h option can be added to the above command line in order to get more info about running options. Note that results are saved in the "results" folder as the program is executed but the folder is completely erased at the start of each run - if the user wants to keep their results, they should be moved elsewhere on end of execution. 
+
+Example of more detailed configurations:
+```
+python xrlpucrio.py -t viper -e blackjack
+```
+
+The above command runs the VIPER technique on the Blackjack environment.
+
+```
+python xrlpucrio.py -t hvalues -e cartpole -n 100000
+```
+
+The above command runs the H-Values/Belief Map technique on the Cart Pole environment for a total of 100.000 episodes.
 
 ### Using file inputs
 
