@@ -1,4 +1,4 @@
-Each section of this page refers to a folder in the project. Note that the section title links to the corresponding section in the GitHub Code page.
+Each section of this page refers to a folder in the project; secion titles link to the corresponding section in the GitHub Code page.
 
 ## [agents](https://github.com/mateuslevisf/xrl-pucrio/tree/main/agents)
 
